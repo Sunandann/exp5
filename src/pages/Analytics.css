@@ -1,0 +1,176 @@
+.analytics-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.analytics-container h1 {
+  margin: 0 0 2rem 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+.dark .analytics-container h1 {
+  color: #ffffff;
+}
+
+.analytics-container h2 {
+  color: #333;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.dark .analytics-container h2 {
+  color: #ffffff;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.analytics-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.analytics-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dark .analytics-card {
+  background-color: #2a2a2a;
+}
+
+.analytics-card h3 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.dark .analytics-card h3 {
+  color: #ffffff;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dark .stat-row {
+  border-bottom-color: #444;
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-row span {
+  color: #666;
+}
+
+.dark .stat-row span {
+  color: #aaa;
+}
+
+.stat-row strong {
+  color: #007bff;
+  font-size: 1.1rem;
+}
+
+.analytics-details {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dark .analytics-details {
+  background-color: #2a2a2a;
+}
+
+.analytics-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.analytics-table thead {
+  background-color: #f5f5f5;
+}
+
+.dark .analytics-table thead {
+  background-color: #1a1a1a;
+}
+
+.analytics-table th {
+  text-align: left;
+  padding: 1rem;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.dark .analytics-table th {
+  color: #ffffff;
+  border-bottom-color: #444;
+}
+
+.analytics-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+}
+
+.dark .analytics-table td {
+  color: #aaa;
+  border-bottom-color: #444;
+}
+
+.income-row {
+  background-color: #f0f8f5;
+}
+
+.dark .income-row {
+  background-color: #1a2a28;
+}
+
+.expense-row {
+  background-color: #fef5f5;
+}
+
+.dark .expense-row {
+  background-color: #2a1a1a;
+}
+
+@media (max-width: 768px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-table {
+    font-size: 0.9rem;
+  }
+
+  .analytics-table th,
+  .analytics-table td {
+    padding: 0.75rem;
+  }
+}
